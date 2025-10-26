@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  padding: 30px;
+}
+
+h1 {
+  color: #333;
+}
+
+input, button {
+  padding: 8px;
+  margin: 5px 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+.create-list {
+  margin-bottom: 20px;
+}
+
+.list {
+  background: white;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.list h2 {
+  margin: 0 0 10px 0;
+}
+
+.list-items {
+  list-style: none;
+  padding: 0;
+}
+
+.list-items li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fafafa;
+  margin-bottom: 5px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.list-items li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
