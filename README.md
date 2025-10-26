@@ -19,7 +19,7 @@ ToDoFrontend/ # Frontend (HTML, CSS, JS)
 cd ToDoApi
 dotnet run
 API disponível em http://localhost:5221/api/TodoLists
-```bash
+```
 Frontend:
 
 Abra ToDoFrontend no VS Code
